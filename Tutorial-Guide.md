@@ -2,16 +2,16 @@
 
 ## Introduction
 
-Welcome to the [Game Name] tutorial! In this guide, you will learn the essential mechanics and controls to embark on your cosmic adventure. Let's get started.
+Welcome to the Stellar Odyssey tutorial! In this guide, you will learn the essential mechanics and controls to embark on your cosmic adventure. Let's get started.
 
 ## Table of Contents
 
 - [1. Movement](#1-movement)
 - [2. Particle Collection](#2-particle-collection)
 - [3. Mass and Upgrades](#3-mass-and-upgrades)
-- [4. Experience Points (XP)](#4-experience-points-xp) *(if applicable)*
-- [5. Automation](#5-automation) *(if applicable)*
-- [6. Reset Mechanics](#6-reset-mechanics) *(if applicable)*
+- [4. Experience Points (XP)](#4-experience-points-xp)
+- [5. Automation](#5-automation)
+- [6. Reset Mechanics](#6-reset-mechanics)
 - [7. Conclusion](#7-conclusion)
 
 ## 1. Movement
@@ -33,15 +33,15 @@ Your primary goal is to collect cosmic particles scattered throughout the univer
 
 As you collect particles, your mass increases. Mass is a valuable resource that you can spend on upgrades. Access the upgrade menu to enhance your abilities and progress faster. Look for upgrades that increase mass gain, particle limits, or regeneration rates.
 
-## 4. Experience Points (XP) *(if applicable)*
+## 4. Experience Points (XP)
 
 After accumulating a significant amount of mass, you'll unlock an experience (XP) mechanic. Leveling up earns you XP points, which grant you various bonuses. Explore the upgrade options tied to XP to improve your character's performance.
 
-## 5. Automation *(if applicable)*
+## 5. Automation
 
 Later in your journey, you'll unlock automation. This includes a robotic companion that collects particles for you. The robot works both online and offline, providing a valuable boost to your progress. Keep an eye on its vision settings for optimal performance.
 
-## 6. Reset Mechanics *(if applicable)*
+## 6. Reset Mechanics
 
 In time, you'll encounter a mechanic that allows you to reset your progress, except for automation. In exchange, you'll gain access to a new currency and gameplay mechanic. Use this option strategically to enhance your cosmic adventure.
 
